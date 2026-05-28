@@ -13,6 +13,8 @@ A macOS Shortcut workflow that takes screenshots, sends them to ChatGPT, generat
 
 ## Folder Structure
 
+```text
+
 ai-screenshot-renamer/
 ├── README.md
 ├── LICENSE
@@ -23,6 +25,8 @@ ai-screenshot-renamer/
 └── examples/
     ├── workflow.png
     └── before-after.png
+    
+```
 
 ## Installation
 
