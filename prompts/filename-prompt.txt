@@ -1,0 +1,25 @@
+Provide a descriptive filename for this screenshot using standard file naming best practices.
+
+Rules:
+
+* lowercase only
+* no spaces
+* use hyphens or underscores
+* no Turkish characters
+* no file extension
+* concise but descriptive
+* maximum 5 words
+
+Output only the filename.
+
+Examples:
+website-layout
+chatgpt-settings
+shortcuts-app-config
+
+Return ONLY the filename.
+No quotes.
+No explanations.
+No extension.
+
+Here’s the screenshot:Repeat Item
